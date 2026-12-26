@@ -13,7 +13,7 @@ This repository hosts a GitHub profile `README.md` and its standardized technolo
 Use this exact HTML format for each technology icon:
 
 ```html
-<a href="[technology-official-link]"><img src="../main/icons/[technology-logo].svg" alt="Android" width="16" height="16"></a>&nbsp;
+<a href="[technology-official-link]"><img src="../main/icons/[technology-logo].svg" alt="Android" width="20" height="16"></a>
 ```
 
 ## Icon Sourcing
@@ -25,13 +25,21 @@ Use this exact HTML format for each technology icon:
 
 ## Icon Processing
 
-1. Convert every downloaded logo to a standardized `64×64` SVG canvas (`width="64" height="64"`).
+1. Use an `80×64` SVG canvas (`width="80" height="64"`): fit the logo inside the left `64×64` area with `16px` transparent right padding (`4px` at `16px` display height).
 2. Preserve the original aspect ratio; do not stretch or distort.
-3. Center the logo horizontally and vertically.
-4. Scale proportionally so its longest edge touches the `64px` canvas boundary.
+3. Center the logo horizontally and vertically within the left `64×64` area.
+4. Scale proportionally so its longest edge touches the `64×64` boundary.
 5. Preserve the original logo's visual appearance, colors, and design.
 6. Save processed SVGs in `icons/`.
 7. Use clean, valid SVG markup with no unnecessary metadata or embedded raster images.
+
+## Documentation Guidelines
+
+When modifying or creating specification documents:
+
+- Be concise: Use simple, direct wording. Avoid unnecessary explanations, redundant statements, and overly technical language.
+- Avoid over-documentation: Explain what needs to be known, not every detail of how a standard or technology works.
+- Preserve critical requirements: Never omit important implementation rules or expected behaviors just to shorten the documentation.
 
 ## Boundaries & Verification
 
