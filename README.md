@@ -1,8 +1,8 @@
 ### Hi there 👋
-<a href="https://dotnet.microsoft.com/"><img src="../main/icons/dotnet.svg" alt=".NET" width="16" height="16"></a>&nbsp;
+<a href="https://dotnet.microsoft.com/"><img src="../main/icons/dotnet.svg" alt=".NET" width="16" height="16"></a>&nbsp; <!-- use https://thesvg.org/icon/microsoft-dotnet --> 
 <a href="https://www.android.com/"><img src="../main/icons/android.svg" alt="Android" width="16" height="16"></a>&nbsp;
 <a href="https://www.arduino.cc/"><img src="../main/icons/arduino.svg" alt="Arduino" width="16" height="16"></a>&nbsp;
-<a href="https://aws.amazon.com/"><img src="../main/icons/aws.svg" alt="AWS" width="16" height="16"></a>&nbsp; <!-- Use https://thesvg.org/icon/amazon-web-services?variant=dark -->
+<a href="https://aws.amazon.com/"><img src="../main/icons/aws.svg" alt="AWS" width="16" height="16"></a>&nbsp; <!-- use https://thesvg.org/icon/amazon-web-services?variant=dark -->
 <a href="https://www.c-language.org/"><img src="../main/icons/c.svg" alt="C" width="16" height="16"></a>&nbsp;
 <a href="https://learn.microsoft.com/en-us/dotnet/csharp/"><img src="../main/icons/csharp.svg" alt="C#" width="16" height="16"></a>&nbsp;
 <a href="https://isocpp.org/"><img src="../main/icons/c_plus_plus.svg" alt="C++" width="16" height="16"></a>&nbsp;
